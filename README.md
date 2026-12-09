@@ -128,6 +128,7 @@ npx playwright show-report
 
 > **Automatización mobile con Maestro + Android Studio**  
 > Flujos E2E sobre app Android: login, navegación, formularios y validación visual en múltiples dispositivos.  
-> *(repositorio próximamente)*
-
+## Otros proyectos
+- [playwright-2fa-e2e](https://github.com/maller993/playwright-2fa-e2e): E2E web de un login con 2FA por email, leyendo el código desde un buzón real (Mailpit).
+- [maestro-auxio-e2e](https://github.com/maller993/maestro-auxio-e2e): E2E Android con Maestro sobre Auxio, un reproductor open source (estado vacío, fuentes de música, modos de selección).
 
