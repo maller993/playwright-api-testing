@@ -2,7 +2,7 @@
 
 [![Playwright API Tests](https://github.com/maller993/playwright-api-testing/actions/workflows/playwright.yml/badge.svg)](https://github.com/maller993/playwright-api-testing/actions)
 
-**María Aller** · QA Automation Engineer (SR+)
+**María Aller** · QA Automation Engineer (SR)
 QA enfocada en testing de APIs y automatización mobile, con experiencia en diseño de estrategias de testing y detección de bugs críticos.
 
 [LinkedIn](https://www.linkedin.com/in/maria-aller/) · aller.maru@gmail.com
