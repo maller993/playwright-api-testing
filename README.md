@@ -1,8 +1,8 @@
 # API testing con Playwright
 
-[![Playwright API Tests](https://github.com/maller993/mi-portfolio-qa/actions/workflows/playwright.yml/badge.svg)](https://github.com/maller993/mi-portfolio-qa/actions)
+[![Playwright API Tests](https://github.com/maller993/playwright-api-testing/actions/workflows/playwright.yml/badge.svg)](https://github.com/maller993/playwright-api-testing/actions)
 
-**María Aller** · QA Automation Engineer (SSR+)
+**María Aller** · QA Automation Engineer (SR+)
 QA enfocada en testing de APIs y automatización mobile, con experiencia en diseño de estrategias de testing y detección de bugs críticos.
 
 [LinkedIn](https://www.linkedin.com/in/maria-aller/) · aller.maru@gmail.com
@@ -54,7 +54,7 @@ Los tests se ejecutan automáticamente en cada push mediante GitHub Actions, per
 
 Podés ver el estado actual del pipeline acá:
 
-[![Playwright API Tests](https://github.com/maller993/mi-portfolio-qa/actions/workflows/playwright.yml/badge.svg)](https://github.com/maller993/mi-portfolio-qa/actions)
+[![Playwright API Tests](https://github.com/maller993/playwright-api-testing/actions/workflows/playwright.yml/badge.svg)](https://github.com/maller993/playwright-api-testing/actions)
 
 ---
 
