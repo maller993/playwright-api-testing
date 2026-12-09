@@ -113,6 +113,8 @@ npx playwright show-report
 | CP001 | Eliminar usuario existente | 200 |
 | CP002 | Intentar eliminar usuario inexistente | 200 |
 
+> JSONPlaceholder simula las escrituras sin persistir nada, por eso eliminar un recurso inexistente también devuelve 200. Se documenta el comportamiento real del mock, no el esperado en una API productiva.
+
 ---
 
 ## Decisiones de diseño
